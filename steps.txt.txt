@@ -1,0 +1,14 @@
+1. create accounts in groq and hugging face
+
+2. F1 uses groq Ai keys
+
+
+
+no more than 40 tools per MCP because LLM's underperform when given with long context parsing
+
+read enginnering blog of different big tech companies like netflix amzon etc..
+
+building LLMs from Scratch course learn it
+
+https://github.com/bmad-code-org/BMAD-METHOD B-MAD frameworks for LLMs
+
